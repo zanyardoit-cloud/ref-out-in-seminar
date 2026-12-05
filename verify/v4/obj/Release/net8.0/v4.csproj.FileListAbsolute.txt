@@ -1,0 +1,4 @@
+D:\temp\ref-out-in-seminar\verify\v4\obj\Release\net8.0\v4.GeneratedMSBuildEditorConfig.editorconfig
+D:\temp\ref-out-in-seminar\verify\v4\obj\Release\net8.0\v4.AssemblyInfoInputs.cache
+D:\temp\ref-out-in-seminar\verify\v4\obj\Release\net8.0\v4.AssemblyInfo.cs
+D:\temp\ref-out-in-seminar\verify\v4\obj\Release\net8.0\v4.csproj.CoreCompileInputs.cache

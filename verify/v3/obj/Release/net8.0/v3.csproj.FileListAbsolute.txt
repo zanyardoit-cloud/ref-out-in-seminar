@@ -1,0 +1,14 @@
+D:\temp\ref-out-in-seminar\verify\v3\bin\Release\net8.0\v3.exe
+D:\temp\ref-out-in-seminar\verify\v3\bin\Release\net8.0\v3.deps.json
+D:\temp\ref-out-in-seminar\verify\v3\bin\Release\net8.0\v3.runtimeconfig.json
+D:\temp\ref-out-in-seminar\verify\v3\bin\Release\net8.0\v3.dll
+D:\temp\ref-out-in-seminar\verify\v3\bin\Release\net8.0\v3.pdb
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.GeneratedMSBuildEditorConfig.editorconfig
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.AssemblyInfoInputs.cache
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.AssemblyInfo.cs
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.csproj.CoreCompileInputs.cache
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.dll
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\refint\v3.dll
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.pdb
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\v3.genruntimeconfig.cache
+D:\temp\ref-out-in-seminar\verify\v3\obj\Release\net8.0\ref\v3.dll

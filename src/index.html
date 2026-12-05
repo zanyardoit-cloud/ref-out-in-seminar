@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ref / out / in — Passing Data Efficiently in C#</title>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="stage-wrap">
+  <div id="stage" data-slide="1" data-step="0" data-theme="night">
+    <!-- runway progress -->
+    <div id="runway" aria-hidden="true"><div id="runway-plane"></div></div>
+
+    <!-- slides injected by deck.js -->
+    <main id="slides"></main>
+
+    <!-- runway bar + help hint -->
+    <div id="hud">
+      <span id="hud-slide"></span>
+      <span id="hud-step"></span>
+    </div>
+    <div id="timer" aria-hidden="true">00:00</div>
+
+    <!-- overlays -->
+    <div id="overview" hidden></div>
+    <div id="minilab" hidden></div>
+    <div id="help" hidden></div>
+    <div id="blackout" hidden></div>
+    <div id="presenter-overlay" hidden></div>
+  </div>
+</div>
+<div id="frame-border" aria-hidden="true"></div>
+<script src="deck.js"></script>
+<style>
+/* print: every slide visible, all steps revealed — for seminar.pdf */
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { overflow: visible !important; background: #fff; }
+  #stage-wrap { position: static; }
+  #stage { transform: none !important; width: 1920px; height: auto; overflow: visible; }
+  .slide { display: block !important; position: static !important; page-break-after: always; height: 1080px; }
+  .step { opacity: 1 !important; visibility: visible !important; }
+  #runway, #hud, #timer, #overview, #minilab, #help, #blackout, #presenter-overlay { display: none !important; }
+}
+</style>
+</body>
+</html>
